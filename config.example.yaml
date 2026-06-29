@@ -1,0 +1,39 @@
+# Weekly Update Skill Configuration
+# Copy this file to config.yaml and fill in your details.
+
+# Your Stripe LDAP username
+username: your-username
+
+# Your team slug (as it appears in Home)
+team_slug: your-team
+
+# Your manager's LDAP username
+manager: manager-username
+
+# Jira projects you work across (will query all for your activity)
+jira_projects:
+  - PROJECT_ONE
+  - PROJECT_TWO
+
+# Compass project slugs to check status on
+compass_projects:
+  - project-one
+  - project-two
+
+# Search terms for Google Drive and shipped emails
+# These should be keywords that surface your team's work
+search_terms:
+  - "your team keyword"
+  - "your product area"
+
+# Optional: specific doc patterns to classify
+# Patterns for 1:1 docs (used to identify manager syncs)
+one_on_one_patterns:
+  - "Manager/You"
+  - "MG/YU"
+
+# Optional: how many docs to deep-read for context (default: 5)
+docs_to_deep_read: 5
+
+# Optional: Google Doc sharing (leave empty to not share)
+share_with_editors: ""
